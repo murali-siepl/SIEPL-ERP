@@ -1,0 +1,239 @@
+/* ===============================
+   SIEPL ERP – Enhanced Modern Theme
+   =============================== */
+
+/* Brand Colors */
+:root {
+    --siepl-primary: #0058B0;
+    --siepl-primary-light: #1C78E8;
+    --siepl-accent: #E8F1FF;
+    --siepl-bg: #F7F9FC;
+}
+
+/* ===============================
+   BEAUTIFUL LOGIN PAGE
+   =============================== */
+
+/* Full Page Gradient Background */
+body[data-route="login"],
+.for-login {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    min-height: 100vh !important;
+}
+
+.page-card-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Login Card - Modern Glass Effect */
+.page-card {
+    background: rgba(255, 255, 255, 0.98) !important;
+    backdrop-filter: blur(20px) !important;
+    border-radius: 24px !important;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3) !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    overflow: hidden !important;
+    max-width: 450px !important;
+    margin: auto !important;
+}
+
+/* Card Header */
+.page-card-head {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none !important;
+    padding: 3rem 2rem !important;
+    text-align: center !important;
+}
+
+.page-card-head .page-title {
+    font-size: 2rem !important;
+    font-weight: 700 !important;
+    color: #ffffff !important;
+    margin: 0 !important;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2) !important;
+}
+
+/* Logo Styling */
+.app-logo {
+    max-height: 70px !important;
+    margin-bottom: 1rem !important;
+    filter: brightness(0) invert(1) !important;
+}
+
+/* Card Body */
+.page-card-body {
+    padding: 2.5rem 2rem !important;
+    background: #ffffff !important;
+}
+
+/* Form Labels */
+.page-card label {
+    font-weight: 600 !important;
+    color: #2d3748 !important;
+    margin-bottom: 0.5rem !important;
+    font-size: 14px !important;
+    display: block !important;
+}
+
+/* Input Fields */
+.page-card input.form-control,
+.page-card .input-with-feedback input {
+    border-radius: 12px !important;
+    padding: 14px 18px !important;
+    border: 2px solid #e2e8f0 !important;
+    transition: all 0.3s ease !important;
+    font-size: 15px !important;
+    background: #f7fafc !important;
+    width: 100% !important;
+}
+
+.page-card input.form-control:focus,
+.page-card .input-with-feedback input:focus {
+    border-color: #667eea !important;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1) !important;
+    background: #ffffff !important;
+    outline: none !important;
+}
+
+/* Login Button */
+.page-card .btn-primary,
+.page-card button[type="submit"] {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border: none !important;
+    padding: 14px 24px !important;
+    border-radius: 12px !important;
+    font-weight: 600 !important;
+    font-size: 16px !important;
+    transition: all 0.3s ease !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    width: 100% !important;
+    margin-top: 1rem !important;
+    color: white !important;
+    cursor: pointer !important;
+}
+
+.page-card .btn-primary:hover,
+.page-card button[type="submit"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 12px 28px rgba(102, 126, 234, 0.4) !important;
+}
+
+.page-card .btn-primary:active,
+.page-card button[type="submit"]:active {
+    transform: translateY(0) !important;
+}
+
+/* Links */
+.page-card a {
+    color: #667eea !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease !important;
+    font-weight: 500 !important;
+}
+
+.page-card a:hover {
+    color: #764ba2 !important;
+    text-decoration: underline !important;
+}
+
+/* Form Groups */
+.page-card .form-group,
+.page-card .input-with-feedback {
+    margin-bottom: 1.5rem !important;
+}
+
+/* Show Password Link */
+.page-card .toggle-password {
+    color: #667eea !important;
+    cursor: pointer !important;
+}
+
+/* ===============================
+   MAIN APP INTERFACE
+   =============================== */
+
+/* TOP BAR */
+.navbar {
+    background-color: var(--siepl-primary) !important;
+    border-bottom: none !important;
+}
+
+.navbar-brand {
+    display: flex !important;
+    align-items: center !important;
+    padding: 6px 18px !important;
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-radius: 40px !important;
+    margin-right: 16px !important;
+    color: white !important;
+    font-weight: 600 !important;
+}
+
+.navbar-brand img {
+    height: 32px !important;
+    width: auto !important;
+    border-radius: 50% !important;
+    padding: 4px !important;
+}
+
+.navbar-brand:after {
+    content: "SIEPL ERP" !important;
+    margin-left: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.navbar .icon {
+    color: white !important;
+}
+
+/* BACKGROUND */
+body:not([data-route="login"]), 
+.desk-container {
+    background: var(--siepl-bg) !important;
+}
+
+/* SIDEBAR */
+.desk-sidebar,
+.standard-sidebar {
+    background: #ffffff !important;
+    border-right: 1px solid #e3e3e3 !important;
+}
+
+.sidebar-item {
+    border-radius: 6px !important;
+    padding: 8px 12px !important;
+}
+
+.standard-sidebar-item:hover {
+    background: var(--siepl-accent) !important;
+}
+
+/* MODULE CARDS */
+.module-section {
+    background: #fff !important;
+    border-radius: 10px !important;
+    border: 1px solid #eaeaea !important;
+}
+
+/* BUTTONS (in main app) */
+body:not([data-route="login"]) .btn-primary {
+    background: var(--siepl-primary) !important;
+    border-color: var(--siepl-primary) !important;
+    border-radius: 6px !important;
+}
+
+body:not([data-route="login"]) .btn-primary:hover {
+    background: var(--siepl-primary-light) !important;
+}
+
+/* Hide Footer */
+.page-footer {
+    display: none !important;
+}

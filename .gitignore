@@ -1,0 +1,44 @@
+# Standard apps - DON'T TRACK
+apps/frappe/
+apps/erpnext/
+apps/hrms/
+apps/india_compliance/
+apps/payments/
+
+# Environment
+env/
+venv/
+*.env
+
+# Logs
+*.log
+logs/
+sites/*/logs/
+
+# Site data & database
+sites/*/private/
+sites/*/public/files/
+sites/*/public/backups/
+sites/*/task-logs/
+sites/*.local/
+!sites/apps.txt
+
+# Build artifacts
+sites/assets/
+node_modules/
+__pycache__/
+*.pyc
+*.compiled
+
+# Redis
+*.rdb
+*.aof
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Config with passwords
+sites/*/site_config.json
+config/
