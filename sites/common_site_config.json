@@ -1,0 +1,18 @@
+{
+ "background_workers": 1,
+ "db_password": "Sieplns76#",
+ "default_site": "site1.local",
+ "file_watcher_port": 6788,
+ "frappe_user": "honey",
+ "gunicorn_workers": 9,
+ "live_reload": true,
+ "redis_cache": "redis://127.0.0.1:13002",
+ "redis_queue": "redis://127.0.0.1:11002",
+ "redis_socketio": "redis://127.0.0.1:13002",
+ "root_login": "root",
+ "root_password": "Sieplns76#",
+ "serve_default_site": true,
+ "socketio_port": 9002,
+ "use_redis_auth": false,
+ "webserver_port": 8000
+}
