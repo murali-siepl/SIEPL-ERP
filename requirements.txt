@@ -1,5 +1,5 @@
-frappe
-erpnext
-hrms
-india_compliance
-payments
+frappe>=15.0.0
+erpnext>=15.0.0
+hrms>=15.0.0
+payments>=15.0.0
+india-compliance>=15.0.0

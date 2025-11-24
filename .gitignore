@@ -1,44 +1,84 @@
-# Standard apps - DON'T TRACK
+# =============================================
+# Frappe/ERPNext Specific Ignore Patterns
+# =============================================
+
+# Core apps (don't track these - install via requirements.txt)
 apps/frappe/
 apps/erpnext/
 apps/hrms/
-apps/india_compliance/
 apps/payments/
+apps/india_compliance/
 
-# Environment
-env/
-venv/
-*.env
+# But DO track our custom apps
+!apps/employee_self_service/
+!apps/siepl_theme/
 
-# Logs
-*.log
-logs/
-sites/*/logs/
+# =============================================
+# Sites Directory - Careful Handling
+# =============================================
 
-# Site data & database
+# Ignore ALL sites by default
+sites/*/
+
+# But selectively allow what we need
+!sites/apps.txt
+!sites/common_site_config.json
+!sites/.gitkeep
+
+# Specifically ignore sensitive/dynamic site data
 sites/*/private/
 sites/*/public/files/
 sites/*/public/backups/
 sites/*/task-logs/
+sites/*/error-snapshot/
+sites/*/locks/
+sites/*/logs/
+
+# Ignore local/dev sites
 sites/*.local/
-!sites/apps.txt
+sites/localhost*/
 
-# Build artifacts
-sites/assets/
-node_modules/
-__pycache__/
+# But allow site_config.json (without passwords) if needed
+# !sites/*/site_config.json
+
+# =============================================
+# Development & Runtime Files
+# =============================================
+
+# Bench directories
+logs/
+config/redis*
+config/supervisor*
+config/nginx*
+
+# Python
 *.pyc
-*.compiled
+__pycache__
+*.egg-info/
+.pytest_cache/
+.coverage
+.env/
+venv/
+env/
 
-# Redis
-*.rdb
-*.aof
+# Node.js
+node_modules/
+assets/
+dist/
 
-# IDEs
-.vscode/
-.idea/
+# IDE & OS files
+.DS_Store
 *.swp
+*.swo
+.idea/
+.vscode/
+*.code-workspace
 
-# Config with passwords
-sites/*/site_config.json
-config/
+# Temporary files
+*.tmp
+*.log
+*.pid
+
+# Database
+*.db
+*.sqlite
